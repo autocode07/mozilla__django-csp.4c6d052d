@@ -1,0 +1,35 @@
+=======
+CHANGES
+=======
+
+v3.0
+====
+
+- Add support for Python 3 and PyPy
+- Move to pytest for testing
+- Add wheel build support
+- Drops support for Django < 1.6, adds support for Django 1.6, 1.7, 1.8 and 1.9
+- Remove leftover references to the old report processing feature (#64)
+- Fix accidental mutation of config (#52)
+
+Please note that this is a big release that touches quite a few parts so please
+make sure you're testing thoroughly and report any issues to
+https://github.com/mozilla/django-csp/issues
+
+v2.0.3
+======
+
+- Disable CSP on built-in error pages.
+
+v2.0.1 & v2.0.2
+===============
+
+No changes. I just can't package Python files.
+
+v2.0
+====
+
+- Dropped report processing feature and code.
+- Complies with CSP v1.0 and v1.1 (excluding experimental features).
+- Dropped support for X-Content-Security-Policy and X-WebKit-CSP
+  headers.
